@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Open Views",
+  "version": "1.0",
+  "description": "Opens Kick and Twitch streams in multiple tabs.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "3zy0073xel8z",
+      "strict_min_version": "109.0"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
